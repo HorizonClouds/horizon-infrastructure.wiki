@@ -39,7 +39,7 @@ Creación y almacenamiento de publicaciones.
 Comentarios y "me gusta" en publicaciones.
 
 Itinerarios:
-Creación y personalización básica de itinerarios sin acceso a información climática.
+Creación y personalización básica de itinerarios sin acceso a información climática ni creación de actividades.
 
 Feed:
 Acceso limitado al feed sin recomendaciones personalizadas ni sugerencias de itinerarios.
@@ -59,12 +59,12 @@ Notificaciones por correo.
 Todas las funcionalidades del plan básico.
 Acceso completo a:
 Estadísticas avanzadas de interacción.
-Información climática y alertas meteorológicas en itinerarios.
+Creación de actividades en itinerarios.
 Recomendaciones personalizadas y sugerencias de itinerarios.
 Mensajería directa entre usuarios.
 Integración con servicios externos, incluyendo notificaciones por correo a través de SendGrid.
 
-
+Adicionalmente, los usuarios premium pueden adquirir el addon de climatología (microservicio de Climatología), que proporciona información climática detallada para personalizar aún más los itinerarios. Este addon se puede adquirir en cualquier momento.
 ## 3. Política de Privacidad y GDPR
 Horizon se compromete a proteger la privacidad de sus usuarios, cumpliendo con el Reglamento General de Protección de Datos (RGPD). La política de privacidad detalla cómo se recopilan, usan y protegen los datos personales de los usuarios.
 
