@@ -10,7 +10,7 @@ Por el esfuerzo y la ayuda prestada al resto de compañeros, especial mención a
 
 | Requisito                                             | Cumplido | Enlace a Pruebas |
 |-------------------------------------------------------|----------|------------------|
-| Interacción completa entre microservicios integrando información a través del backend | NO       |                  |
+| Interacción completa entre microservicios integrando información a través del backend | ✅|                  |
 
 
 1. Interacción completa entre microservicios integrando información a través del backend
