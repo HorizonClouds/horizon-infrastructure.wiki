@@ -66,16 +66,16 @@ Adicionalmente, los usuarios premium pueden adquirir el addon de climatología (
 ## 3. Política de Privacidad y GDPR
 Horizon se compromete a proteger la privacidad de sus usuarios, cumpliendo con el Reglamento General de Protección de Datos (RGPD). La política de privacidad detalla cómo se recopilan, usan y protegen los datos personales de los usuarios.
 
-Recopilación y Uso de Datos
+**Recopilación y Uso de Datos**
+- Datos Personales Recopilados: Horizon recopila información personal como nombres, direcciones de correo electrónico y datos de usuario relacionados con publicaciones e interacciones.
+- Consentimiento del Usuario: Antes de crear una cuenta, el usuario debe otorgar su consentimiento explícito para procesar sus datos personales conforme a la política de privacidad.
 
-Datos Personales Recopilados: Horizon recopila información personal como nombres, direcciones de correo electrónico y datos de usuario relacionados con publicaciones e interacciones.
-Consentimiento del Usuario: Antes de crear una cuenta, el usuario debe otorgar su consentimiento explícito para procesar sus datos personales conforme a la política de privacidad.
-Derechos de los Usuarios
-
-Acceso y Rectificación de Datos: Los usuarios tienen derecho a acceder y corregir sus datos personales.
-Eliminación de Datos: Los usuarios pueden solicitar la eliminación de sus datos personales cuando ya no sean necesarios para los fines originales.
-Portabilidad de Datos: Los usuarios pueden solicitar la transferencia de sus datos a otro servicio.
+**Derechos de los Usuarios**
+- Acceso y Rectificación de Datos: Los usuarios tienen derecho a acceder y corregir sus datos personales.
+- Eliminación de Datos: Los usuarios pueden solicitar la eliminación de sus datos personales cuando ya no sean necesarios para los fines originales.
+- Portabilidad de Datos: Los usuarios pueden solicitar la transferencia de sus datos a otro servicio.
 Seguridad de los Datos
+
 Horizon implementa medidas de seguridad para proteger los datos de los usuarios, como cifrado y control de acceso.
 
 ## 4. Modificaciones y Cancelaciones
@@ -85,6 +85,7 @@ Cancelaciones de Suscripción: Los usuarios pueden cancelar su suscripción al p
 
 ## 5. Contacto y Soporte
 
-Soporte para Plan Básico: Acceso limitado a la base de conocimientos.
-Soporte para Plan Premium: Soporte prioritario por correo electrónico y chat.
+- Soporte para Plan Básico: Acceso limitado a la base de conocimientos.
+- Soporte para Plan Premium: Soporte prioritario por correo electrónico y chat.
+
 Para más información o asistencia, contáctanos en: soporte@horizon.com
