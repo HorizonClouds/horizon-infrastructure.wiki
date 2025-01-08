@@ -10,7 +10,7 @@ Por el esfuerzo y la ayuda prestada al resto de compañeros, especial mención a
 
 | Requisito                                             | Cumplido | Enlace a Pruebas |
 |-------------------------------------------------------|----------|------------------|
-| Interacción completa entre microservicios integrando información a través del backend | ✅|                  |
+| Interacción completa entre microservicios integrando información a través del backend | ✅|[HORIZON-INFRASTRUCTURE](https://github.com/HorizonClouds/horizon-infrastructure)                  |
 
 
 1. Interacción completa entre microservicios integrando información a través del backend
