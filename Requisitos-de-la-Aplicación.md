@@ -1,6 +1,10 @@
 # Nivel de Acabado
 
+| Categoría                                             | Nivel de Acabado| Calificación |
+|-------------------------------------------------------|----------|------------------|
+|Aplicación|Avanzado|10|
 
+Por el esfuerzo y la ayuda prestada al resto de compañeros, especial mención a Manuel Otero y Javier Fernandez, cuyas calificaciones debieran de ser las máximas posibles. 
 
 # Requisitos Básicos
 
