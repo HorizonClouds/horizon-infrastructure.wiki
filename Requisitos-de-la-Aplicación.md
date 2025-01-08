@@ -4,9 +4,28 @@
 
 # Requisitos Básicos
 
+| Requisito                                             | Cumplido | Enlace a Pruebas |
+|-------------------------------------------------------|----------|------------------|
+| Interacción completa entre microservicios integrando información a través del backend | NO       |                  |
+
+
 1. Interacción completa entre microservicios integrando información a través del backend
 
+
 # Requisitos Avanzados
+
+
+| Requisito                                             | Cumplido | Enlace a Pruebas |
+|-------------------------------------------------------|----------|------------------|
+| Tener un frontend común que integre los frontends de cada uno de los microservicios. Cada pareja debe 
+ocuparse, al menos, de la parte específica de su microservicio en el frontend común.  | ✅|                  |
+| Realizar pruebas de integración automatizadas con los otros microservicios utilizando el sistema de integración continua.                            | ✅       |                  |
+| Hacer uso de un API Gateway con funcionalidad avanzada como un mecanismo de throttling o de 
+autenticación. | ✅|                  |
+|mensajes para todos 
+los microservicios. Si no es para todos, debe justificarse de forma razonada.                   | ✅|                  |
+
+
 1. Tener un frontend común que integre los frontends de cada uno de los microservicios. Cada pareja debe 
 ocuparse, al menos, de la parte específica de su microservicio en el frontend común. 
 
