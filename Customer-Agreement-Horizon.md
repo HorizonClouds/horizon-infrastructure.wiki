@@ -12,16 +12,16 @@ Los usuarios deben cumplir con todas las leyes y regulaciones aplicables en su u
 ### 1.2 Término y Terminación
 Este acuerdo entrará en vigencia a partir de la fecha en que el usuario acceda a los servicios de Horizon y continuará hasta que sea terminado por cualquiera de las partes:
 
-Terminación por Parte del Usuario
+- Terminación por Parte del Usuario:
 El usuario puede dar por terminado este Acuerdo en cualquier momento simplemente dejando de utilizar el servicio. También puede proceder a eliminar su cuenta.
 
-Terminación por Parte de Horizon
+- Terminación por Parte de Horizon:
 Horizon no rescindirá el acuerdo ni suspenderá el acceso del usuario sin causa suficiente o en situaciones donde las acciones del usuario constituyan un incumplimiento sustancial de este acuerdo. Horizon proporcionará un aviso razonable y la oportunidad de abordar cualquier presunto incumplimiento antes de proceder con la rescisión.
 
-Efectos de la Terminación
+- Efectos de la Terminación:
 Una vez terminado este acuerdo, el derecho del usuario a utilizar el servicio cesará inmediatamente, excepto en los casos donde Horizon inicie la terminación sin causa suficiente o cuando las acciones del usuario no constituyan un incumplimiento sustancial de este acuerdo. En estos casos, Horizon puede, a su entera discreción, eliminar la cuenta y cualquier dato relacionado.
 
-Supervivencia
+- Supervivencia:
 Las disposiciones de este acuerdo que, por su naturaleza, deban sobrevivir a la terminación, permanecerán en pleno vigor y efecto.
 
 ## 2. Precios y Servicios
